@@ -1,1 +1,1 @@
-console.log("PR")
+console.log("PR - Pull request!")
