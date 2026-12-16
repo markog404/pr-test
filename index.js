@@ -1,1 +1,1 @@
-console.log("PR")
+console.log("Nova poruka")
