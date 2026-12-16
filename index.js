@@ -1,1 +1,1 @@
-console.log("PR - Pull request!")
+console.log("Nova poruka")
